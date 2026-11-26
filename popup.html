@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Shopify Address Autofill</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <main class="app">
+    <header class="header">
+      <div class="brand-icon">SA</div>
+      <div><h1>Address Autofill</h1><p>Real-world address lookup</p></div>
+    </header>
+
+    <section class="notice">
+      <strong>Use a deliverable address</strong>
+      <span>Choose an address you are authorized to use. Search results come from OpenStreetMap contributors.</span>
+    </section>
+
+    <label for="country">Country <em>*</em></label>
+    <select id="country"><option value="">Loading countries…</option></select>
+
+    <label for="state">State / Province</label>
+    <select id="state" disabled><option value="">Select country first</option></select>
+
+    <section class="notice" style="margin-top:14px">
+      <strong>Automatic address lookup</strong>
+      <span>Select only country and state. The extension will search for a real mapped address automatically. Results depend on map coverage.</span>
+    </section>
+
+    <div id="results" class="results"></div>
+
+    <button id="fillBtn" class="primary" disabled>Find & Fill Address</button>
+    <div id="status" class="status" role="status" aria-live="polite"></div>
+
+    
+<footer class="footer">
+    <div class="footer-left">
+        <span>Address data © OpenStreetMap<br>contributors · Powered by Photon</span>
+    </div>
+
+    <div class="footer-right">
+        <!-- <span class="footer-dot"></span> -->
+        <span>Copyright © 2026</span>
+        <a href="https://github.com/jd-savaj"
+           target="_blank"
+           rel="noopener noreferrer">
+            JD Savaj
+            <span class="external-icon">↗</span>
+        </a>
+    </div>
+</footer>
+
+  </main>
+  <!-- <script src="countries.js"></script> -->
+  <script src="shopify_countries.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>
